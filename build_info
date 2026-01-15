@@ -1,0 +1,8 @@
+#To build the app
+docker build -t (dockerhub username)/springapp:v1.0.0 .
+
+#To run the app
+docker run -d -p (your port num):(app port num) --name (container name) (dockerhub username)/springapp:v1.0.0
+
+#To push the app
+docker push (dockerhub username)/springapp:v1.0.0 .
